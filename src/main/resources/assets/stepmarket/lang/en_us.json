@@ -1,0 +1,15 @@
+{
+  "key.stepmarket.open_market": "Open Marketplace",
+  "key.stepmarket.open_graph": "Open Market Graph",
+  "key.categories.stepmarket": "Step Market",
+  "gui.stepmarket.title": "Marketplace",
+  "gui.stepmarket.search": "Search items...",
+  "gui.stepmarket.hint": "Click: buy 1   Shift-click: buy a stack   Scroll: change page",
+  "gui.stepmarket.open_graph": "Graph",
+  "gui.stepmarket.open_market": "Marketplace",
+  "gui.stepmarket.graph_title": "Market Graph",
+  "gui.stepmarket.graph_hint": "Click a color to show or hide its line",
+  "gui.stepmarket.show_all": "Show all",
+  "gui.stepmarket.hide_all": "Hide all",
+  "gui.stepmarket.no_data": "Waiting for market data..."
+}
