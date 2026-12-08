@@ -20,7 +20,7 @@ public final class MoneyHud {
 
     public static void render(GuiGraphics g, DeltaTracker deltaTracker) {
         Minecraft mc = Minecraft.getInstance();
-        if (mc.player == null || mc.options.hideGui || mc.options.renderDebug) {
+        if (mc.player == null || mc.options.hideGui) {
             return;
         }
         Font font = mc.font;
